@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>AIGrid.ConsoleClient</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AIGrid.Core\AIGrid.Core.csproj" />
+    <!-- Bots + legal-move candidates are reused from the sim harness (the design plan). -->
+    <ProjectReference Include="..\AIGrid.Sim\AIGrid.Sim.csproj" />
+    <!-- FeedEvent/FeedKind ticker contract — portable (the ticker contract). -->
+    <ProjectReference Include="..\AIGrid.Narration\AIGrid.Narration.csproj" />
+    <!-- Onboarding/coaching layer, extracted to a portable lib (the coaching layer). -->
+    <ProjectReference Include="..\AIGrid.Guidance\AIGrid.Guidance.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Balance data lives in data/; copied to output. -->
+    <Content Include="..\..\data\game-data.json" Link="game-data.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Spectre.Console" Version="0.57.2" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,3171 @@
+{
+ "payment": [
+  10,
+  22,
+  33,
+  44,
+  54,
+  64,
+  73,
+  82,
+  90,
+  98,
+  105,
+  112,
+  118,
+  124,
+  129,
+  134,
+  138,
+  142,
+  145,
+  148,
+  150
+ ],
+ "plants": [
+  {
+   "number": 3,
+   "cities": 1,
+   "consumption": 2,
+   "aiGridResource": "water"
+  },
+  {
+   "number": 4,
+   "cities": 1,
+   "consumption": 2,
+   "aiGridResource": "electricity"
+  },
+  {
+   "number": 5,
+   "cities": 1,
+   "consumption": 2,
+   "aiGridResource": "electricity|water"
+  },
+  {
+   "number": 6,
+   "cities": 1,
+   "consumption": 1,
+   "aiGridResource": "bandwidth"
+  },
+  {
+   "number": 7,
+   "cities": 2,
+   "consumption": 3,
+   "aiGridResource": "water"
+  },
+  {
+   "number": 8,
+   "cities": 2,
+   "consumption": 3,
+   "aiGridResource": "electricity"
+  },
+  {
+   "number": 9,
+   "cities": 1,
+   "consumption": 1,
+   "aiGridResource": "water"
+  },
+  {
+   "number": 10,
+   "cities": 2,
+   "consumption": 2,
+   "aiGridResource": "electricity"
+  },
+  {
+   "number": 11,
+   "cities": 2,
+   "consumption": 1,
+   "aiGridResource": "chips"
+  },
+  {
+   "number": 12,
+   "cities": 2,
+   "consumption": 2,
+   "aiGridResource": "electricity|water"
+  },
+  {
+   "number": 13,
+   "cities": 1,
+   "consumption": 0,
+   "aiGridResource": "none"
+  },
+  {
+   "number": 14,
+   "cities": 2,
+   "consumption": 2,
+   "aiGridResource": "bandwidth"
+  },
+  {
+   "number": 15,
+   "cities": 3,
+   "consumption": 2,
+   "aiGridResource": "electricity"
+  },
+  {
+   "number": 16,
+   "cities": 3,
+   "consumption": 2,
+   "aiGridResource": "water"
+  },
+  {
+   "number": 17,
+   "cities": 2,
+   "consumption": 1,
+   "aiGridResource": "chips"
+  },
+  {
+   "number": 18,
+   "cities": 2,
+   "consumption": 0,
+   "aiGridResource": "none"
+  },
+  {
+   "number": 19,
+   "cities": 3,
+   "consumption": 2,
+   "aiGridResource": "bandwidth"
+  },
+  {
+   "number": 20,
+   "cities": 5,
+   "consumption": 3,
+   "aiGridResource": "electricity"
+  },
+  {
+   "number": 21,
+   "cities": 4,
+   "consumption": 2,
+   "aiGridResource": "electricity|water"
+  },
+  {
+   "number": 22,
+   "cities": 2,
+   "consumption": 0,
+   "aiGridResource": "none"
+  },
+  {
+   "number": 23,
+   "cities": 3,
+   "consumption": 1,
+   "aiGridResource": "chips"
+  },
+  {
+   "number": 24,
+   "cities": 4,
+   "consumption": 2,
+   "aiGridResource": "bandwidth"
+  },
+  {
+   "number": 25,
+   "cities": 5,
+   "consumption": 2,
+   "aiGridResource": "electricity"
+  },
+  {
+   "number": 26,
+   "cities": 5,
+   "consumption": 2,
+   "aiGridResource": "water"
+  },
+  {
+   "number": 27,
+   "cities": 3,
+   "consumption": 0,
+   "aiGridResource": "none"
+  },
+  {
+   "number": 28,
+   "cities": 4,
+   "consumption": 1,
+   "aiGridResource": "chips"
+  },
+  {
+   "number": 29,
+   "cities": 4,
+   "consumption": 1,
+   "aiGridResource": "electricity|water"
+  },
+  {
+   "number": 30,
+   "cities": 6,
+   "consumption": 3,
+   "aiGridResource": "bandwidth"
+  },
+  {
+   "number": 31,
+   "cities": 6,
+   "consumption": 3,
+   "aiGridResource": "electricity"
+  },
+  {
+   "number": 32,
+   "cities": 6,
+   "consumption": 3,
+   "aiGridResource": "water"
+  },
+  {
+   "number": 33,
+   "cities": 4,
+   "consumption": 0,
+   "aiGridResource": "none"
+  },
+  {
+   "number": 34,
+   "cities": 5,
+   "consumption": 1,
+   "aiGridResource": "chips"
+  },
+  {
+   "number": 35,
+   "cities": 5,
+   "consumption": 1,
+   "aiGridResource": "water"
+  },
+  {
+   "number": 36,
+   "cities": 7,
+   "consumption": 3,
+   "aiGridResource": "electricity"
+  },
+  {
+   "number": 37,
+   "cities": 4,
+   "consumption": 0,
+   "aiGridResource": "none"
+  },
+  {
+   "number": 38,
+   "cities": 7,
+   "consumption": 3,
+   "aiGridResource": "bandwidth"
+  },
+  {
+   "number": 39,
+   "cities": 6,
+   "consumption": 1,
+   "aiGridResource": "chips"
+  },
+  {
+   "number": 40,
+   "cities": 6,
+   "consumption": 2,
+   "aiGridResource": "water"
+  },
+  {
+   "number": 42,
+   "cities": 6,
+   "consumption": 2,
+   "aiGridResource": "electricity"
+  },
+  {
+   "number": 44,
+   "cities": 5,
+   "consumption": 0,
+   "aiGridResource": "none"
+  },
+  {
+   "number": 46,
+   "cities": 7,
+   "consumption": 3,
+   "aiGridResource": "electricity|water"
+  },
+  {
+   "number": 50,
+   "cities": 6,
+   "consumption": 0,
+   "aiGridResource": "none"
+  }
+ ],
+ "resourceMarket": {
+  "totalTokens": {
+   "electricity": 24,
+   "water": 24,
+   "bandwidth": 24,
+   "chips": 12
+  },
+  "ladder": {
+   "electricity": {
+    "prices": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "slotsPerPrice": 3
+   },
+   "water": {
+    "prices": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "slotsPerPrice": 3
+   },
+   "bandwidth": {
+    "prices": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "slotsPerPrice": 3
+   },
+   "chips": {
+    "prices": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     12,
+     14,
+     16
+    ],
+    "slotsPerPrice": 1
+   }
+  },
+  "initialFill": {
+   "electricity": 24,
+   "water": 18,
+   "bandwidth": 6,
+   "chips": 2
+  },
+  "initialCheapestPrice": {
+   "electricity": 1,
+   "water": 3,
+   "bandwidth": 7,
+   "chips": 14
+  }
+ },
+ "resupplyByPlayersResourceStep": {
+  "2": {
+   "electricity": [
+    3,
+    4,
+    3
+   ],
+   "water": [
+    2,
+    2,
+    4
+   ],
+   "bandwidth": [
+    1,
+    2,
+    3
+   ],
+   "chips": [
+    1,
+    1,
+    1
+   ]
+  },
+  "3": {
+   "electricity": [
+    4,
+    5,
+    3
+   ],
+   "water": [
+    2,
+    3,
+    4
+   ],
+   "bandwidth": [
+    1,
+    2,
+    3
+   ],
+   "chips": [
+    1,
+    1,
+    1
+   ]
+  },
+  "4": {
+   "electricity": [
+    5,
+    6,
+    4
+   ],
+   "water": [
+    3,
+    4,
+    5
+   ],
+   "bandwidth": [
+    2,
+    3,
+    4
+   ],
+   "chips": [
+    1,
+    2,
+    2
+   ]
+  },
+  "5": {
+   "electricity": [
+    5,
+    7,
+    5
+   ],
+   "water": [
+    4,
+    5,
+    6
+   ],
+   "bandwidth": [
+    3,
+    3,
+    5
+   ],
+   "chips": [
+    2,
+    3,
+    2
+   ]
+  },
+  "6": {
+   "electricity": [
+    7,
+    9,
+    6
+   ],
+   "water": [
+    5,
+    6,
+    7
+   ],
+   "bandwidth": [
+    3,
+    5,
+    6
+   ],
+   "chips": [
+    2,
+    3,
+    3
+   ]
+  }
+ },
+ "buildCostByOccupant": [
+  10,
+  15,
+  20
+ ],
+ "startingCash": 50,
+ "market": {
+  "active": 4,
+  "future": 4,
+  "step3Active": 6,
+  "plugTierMax": 15,
+  "discountMinimumBid": 1
+ },
+ "playerCounts": {
+  "standard": {
+   "2": {
+    "areasUsed": 3,
+    "maxPlantsPerPlayer": 3,
+    "step2Trigger": 7,
+    "endTrigger": 18,
+    "removePlugPlants": 1,
+    "removeSocketPlants": 5
+   },
+   "3": {
+    "areasUsed": 3,
+    "maxPlantsPerPlayer": 3,
+    "step2Trigger": 7,
+    "endTrigger": 17,
+    "removePlugPlants": 2,
+    "removeSocketPlants": 6
+   },
+   "4": {
+    "areasUsed": 4,
+    "maxPlantsPerPlayer": 3,
+    "step2Trigger": 7,
+    "endTrigger": 17,
+    "removePlugPlants": 1,
+    "removeSocketPlants": 3
+   },
+   "5": {
+    "areasUsed": 5,
+    "maxPlantsPerPlayer": 3,
+    "step2Trigger": 7,
+    "endTrigger": 15,
+    "removePlugPlants": 0,
+    "removeSocketPlants": 0
+   },
+   "6": {
+    "areasUsed": 5,
+    "maxPlantsPerPlayer": 3,
+    "step2Trigger": 6,
+    "endTrigger": 14,
+    "removePlugPlants": 0,
+    "removeSocketPlants": 0
+   }
+  }
+ },
+ "maps": {
+  "uscorridor": {
+   "name": "US Datacenter Corridor",
+   "blurb": "Original AI Grid map: 42 US datacenter-hub metros across 6 zones.",
+   "devBaseline": false,
+   "areas": 6,
+   "cityCount": 42,
+   "edgeCount": 83,
+   "cities": [
+    {
+     "id": "seattle",
+     "area": 1,
+     "x": 100,
+     "y": 60
+    },
+    {
+     "id": "portland",
+     "area": 1,
+     "x": 80,
+     "y": 150
+    },
+    {
+     "id": "boise",
+     "area": 1,
+     "x": 250,
+     "y": 170
+    },
+    {
+     "id": "sacramento",
+     "area": 1,
+     "x": 140,
+     "y": 330
+    },
+    {
+     "id": "sanfrancisco",
+     "area": 1,
+     "x": 50,
+     "y": 390,
+     "code": "sfo"
+    },
+    {
+     "id": "oakland",
+     "area": 1,
+     "x": 110,
+     "y": 370
+    },
+    {
+     "id": "siliconvalley",
+     "area": 1,
+     "x": 90,
+     "y": 450,
+     "code": "svl"
+    },
+    {
+     "id": "fresno",
+     "area": 2,
+     "x": 180,
+     "y": 480
+    },
+    {
+     "id": "losangeles",
+     "area": 2,
+     "x": 140,
+     "y": 590
+    },
+    {
+     "id": "anaheim",
+     "area": 2,
+     "x": 200,
+     "y": 630
+    },
+    {
+     "id": "lasvegas",
+     "area": 2,
+     "x": 280,
+     "y": 480
+    },
+    {
+     "id": "phoenix",
+     "area": 2,
+     "x": 330,
+     "y": 620
+    },
+    {
+     "id": "tucson",
+     "area": 2,
+     "x": 360,
+     "y": 700
+    },
+    {
+     "id": "albuquerque",
+     "area": 2,
+     "x": 470,
+     "y": 560
+    },
+    {
+     "id": "saltlake",
+     "area": 3,
+     "x": 340,
+     "y": 320,
+     "code": "slc"
+    },
+    {
+     "id": "denver",
+     "area": 3,
+     "x": 470,
+     "y": 390
+    },
+    {
+     "id": "cheyenne",
+     "area": 3,
+     "x": 460,
+     "y": 300,
+     "code": "chy"
+    },
+    {
+     "id": "omaha",
+     "area": 3,
+     "x": 620,
+     "y": 330
+    },
+    {
+     "id": "kansascity",
+     "area": 3,
+     "x": 640,
+     "y": 420
+    },
+    {
+     "id": "wichita",
+     "area": 3,
+     "x": 600,
+     "y": 500
+    },
+    {
+     "id": "oklahoma",
+     "area": 3,
+     "x": 610,
+     "y": 570
+    },
+    {
+     "id": "elpaso",
+     "area": 4,
+     "x": 450,
+     "y": 700
+    },
+    {
+     "id": "austin",
+     "area": 4,
+     "x": 600,
+     "y": 760
+    },
+    {
+     "id": "dallas",
+     "area": 4,
+     "x": 630,
+     "y": 660
+    },
+    {
+     "id": "houston",
+     "area": 4,
+     "x": 670,
+     "y": 810
+    },
+    {
+     "id": "memphis",
+     "area": 4,
+     "x": 750,
+     "y": 590
+    },
+    {
+     "id": "nola",
+     "area": 4,
+     "x": 760,
+     "y": 780
+    },
+    {
+     "id": "littlerock",
+     "area": 4,
+     "x": 690,
+     "y": 640
+    },
+    {
+     "id": "minneapolis",
+     "area": 5,
+     "x": 650,
+     "y": 200
+    },
+    {
+     "id": "chicago",
+     "area": 5,
+     "x": 740,
+     "y": 280
+    },
+    {
+     "id": "stlouis",
+     "area": 5,
+     "x": 720,
+     "y": 430
+    },
+    {
+     "id": "indianapolis",
+     "area": 5,
+     "x": 790,
+     "y": 360
+    },
+    {
+     "id": "detroit",
+     "area": 5,
+     "x": 810,
+     "y": 240
+    },
+    {
+     "id": "columbus",
+     "area": 5,
+     "x": 830,
+     "y": 340
+    },
+    {
+     "id": "cleveland",
+     "area": 5,
+     "x": 840,
+     "y": 280
+    },
+    {
+     "id": "pittsburgh",
+     "area": 6,
+     "x": 870,
+     "y": 330
+    },
+    {
+     "id": "ashburn",
+     "area": 6,
+     "x": 900,
+     "y": 420
+    },
+    {
+     "id": "philadelphia",
+     "area": 6,
+     "x": 930,
+     "y": 350
+    },
+    {
+     "id": "newyork",
+     "area": 6,
+     "x": 940,
+     "y": 290
+    },
+    {
+     "id": "boston",
+     "area": 6,
+     "x": 960,
+     "y": 200
+    },
+    {
+     "id": "charlotte",
+     "area": 6,
+     "x": 880,
+     "y": 520,
+     "code": "clt"
+    },
+    {
+     "id": "atlanta",
+     "area": 6,
+     "x": 820,
+     "y": 580
+    }
+   ],
+   "edges": [
+    {
+     "a": "seattle",
+     "b": "portland",
+     "cost": 5
+    },
+    {
+     "a": "portland",
+     "b": "boise",
+     "cost": 12
+    },
+    {
+     "a": "seattle",
+     "b": "boise",
+     "cost": 13
+    },
+    {
+     "a": "portland",
+     "b": "sacramento",
+     "cost": 15
+    },
+    {
+     "a": "sacramento",
+     "b": "oakland",
+     "cost": 8
+    },
+    {
+     "a": "oakland",
+     "b": "sanfrancisco",
+     "cost": 3
+    },
+    {
+     "a": "sanfrancisco",
+     "b": "siliconvalley",
+     "cost": 0
+    },
+    {
+     "a": "oakland",
+     "b": "siliconvalley",
+     "cost": 4
+    },
+    {
+     "a": "sacramento",
+     "b": "siliconvalley",
+     "cost": 9
+    },
+    {
+     "a": "seattle",
+     "b": "sacramento",
+     "cost": 17
+    },
+    {
+     "a": "fresno",
+     "b": "losangeles",
+     "cost": 9
+    },
+    {
+     "a": "losangeles",
+     "b": "anaheim",
+     "cost": 3
+    },
+    {
+     "a": "anaheim",
+     "b": "phoenix",
+     "cost": 14
+    },
+    {
+     "a": "losangeles",
+     "b": "lasvegas",
+     "cost": 12
+    },
+    {
+     "a": "lasvegas",
+     "b": "phoenix",
+     "cost": 11
+    },
+    {
+     "a": "phoenix",
+     "b": "tucson",
+     "cost": 7
+    },
+    {
+     "a": "tucson",
+     "b": "albuquerque",
+     "cost": 13
+    },
+    {
+     "a": "phoenix",
+     "b": "albuquerque",
+     "cost": 12
+    },
+    {
+     "a": "fresno",
+     "b": "lasvegas",
+     "cost": 11
+    },
+    {
+     "a": "saltlake",
+     "b": "cheyenne",
+     "cost": 10
+    },
+    {
+     "a": "cheyenne",
+     "b": "denver",
+     "cost": 6
+    },
+    {
+     "a": "denver",
+     "b": "kansascity",
+     "cost": 14
+    },
+    {
+     "a": "cheyenne",
+     "b": "omaha",
+     "cost": 13
+    },
+    {
+     "a": "omaha",
+     "b": "kansascity",
+     "cost": 7
+    },
+    {
+     "a": "kansascity",
+     "b": "wichita",
+     "cost": 6
+    },
+    {
+     "a": "wichita",
+     "b": "oklahoma",
+     "cost": 6
+    },
+    {
+     "a": "denver",
+     "b": "wichita",
+     "cost": 12
+    },
+    {
+     "a": "saltlake",
+     "b": "denver",
+     "cost": 11
+    },
+    {
+     "a": "kansascity",
+     "b": "oklahoma",
+     "cost": 9
+    },
+    {
+     "a": "elpaso",
+     "b": "austin",
+     "cost": 15
+    },
+    {
+     "a": "austin",
+     "b": "dallas",
+     "cost": 8
+    },
+    {
+     "a": "austin",
+     "b": "houston",
+     "cost": 8
+    },
+    {
+     "a": "dallas",
+     "b": "houston",
+     "cost": 10
+    },
+    {
+     "a": "dallas",
+     "b": "littlerock",
+     "cost": 9
+    },
+    {
+     "a": "littlerock",
+     "b": "memphis",
+     "cost": 6
+    },
+    {
+     "a": "memphis",
+     "b": "nola",
+     "cost": 12
+    },
+    {
+     "a": "houston",
+     "b": "nola",
+     "cost": 9
+    },
+    {
+     "a": "dallas",
+     "b": "memphis",
+     "cost": 12
+    },
+    {
+     "a": "littlerock",
+     "b": "nola",
+     "cost": 10
+    },
+    {
+     "a": "minneapolis",
+     "b": "chicago",
+     "cost": 10
+    },
+    {
+     "a": "chicago",
+     "b": "indianapolis",
+     "cost": 7
+    },
+    {
+     "a": "chicago",
+     "b": "detroit",
+     "cost": 9
+    },
+    {
+     "a": "detroit",
+     "b": "cleveland",
+     "cost": 5
+    },
+    {
+     "a": "cleveland",
+     "b": "columbus",
+     "cost": 5
+    },
+    {
+     "a": "columbus",
+     "b": "indianapolis",
+     "cost": 6
+    },
+    {
+     "a": "indianapolis",
+     "b": "stlouis",
+     "cost": 8
+    },
+    {
+     "a": "stlouis",
+     "b": "chicago",
+     "cost": 9
+    },
+    {
+     "a": "columbus",
+     "b": "detroit",
+     "cost": 7
+    },
+    {
+     "a": "minneapolis",
+     "b": "stlouis",
+     "cost": 14
+    },
+    {
+     "a": "chicago",
+     "b": "cleveland",
+     "cost": 10
+    },
+    {
+     "a": "boston",
+     "b": "newyork",
+     "cost": 6
+    },
+    {
+     "a": "newyork",
+     "b": "philadelphia",
+     "cost": 4
+    },
+    {
+     "a": "philadelphia",
+     "b": "ashburn",
+     "cost": 6
+    },
+    {
+     "a": "ashburn",
+     "b": "pittsburgh",
+     "cost": 9
+    },
+    {
+     "a": "pittsburgh",
+     "b": "philadelphia",
+     "cost": 10
+    },
+    {
+     "a": "ashburn",
+     "b": "charlotte",
+     "cost": 10
+    },
+    {
+     "a": "charlotte",
+     "b": "atlanta",
+     "cost": 8
+    },
+    {
+     "a": "newyork",
+     "b": "pittsburgh",
+     "cost": 12
+    },
+    {
+     "a": "philadelphia",
+     "b": "charlotte",
+     "cost": 13
+    },
+    {
+     "a": "atlanta",
+     "b": "ashburn",
+     "cost": 12
+    },
+    {
+     "a": "siliconvalley",
+     "b": "fresno",
+     "cost": 8
+    },
+    {
+     "a": "sacramento",
+     "b": "fresno",
+     "cost": 10
+    },
+    {
+     "a": "lasvegas",
+     "b": "sacramento",
+     "cost": 14
+    },
+    {
+     "a": "lasvegas",
+     "b": "boise",
+     "cost": 17
+    },
+    {
+     "a": "boise",
+     "b": "saltlake",
+     "cost": 13
+    },
+    {
+     "a": "sacramento",
+     "b": "saltlake",
+     "cost": 20
+    },
+    {
+     "a": "lasvegas",
+     "b": "saltlake",
+     "cost": 12
+    },
+    {
+     "a": "albuquerque",
+     "b": "denver",
+     "cost": 14
+    },
+    {
+     "a": "albuquerque",
+     "b": "oklahoma",
+     "cost": 14
+    },
+    {
+     "a": "albuquerque",
+     "b": "elpaso",
+     "cost": 10
+    },
+    {
+     "a": "tucson",
+     "b": "elpaso",
+     "cost": 11
+    },
+    {
+     "a": "oklahoma",
+     "b": "dallas",
+     "cost": 8
+    },
+    {
+     "a": "wichita",
+     "b": "dallas",
+     "cost": 16
+    },
+    {
+     "a": "denver",
+     "b": "elpaso",
+     "cost": 18
+    },
+    {
+     "a": "kansascity",
+     "b": "stlouis",
+     "cost": 8
+    },
+    {
+     "a": "omaha",
+     "b": "minneapolis",
+     "cost": 12
+    },
+    {
+     "a": "memphis",
+     "b": "stlouis",
+     "cost": 10
+    },
+    {
+     "a": "littlerock",
+     "b": "stlouis",
+     "cost": 13
+    },
+    {
+     "a": "memphis",
+     "b": "atlanta",
+     "cost": 13
+    },
+    {
+     "a": "nola",
+     "b": "atlanta",
+     "cost": 16
+    },
+    {
+     "a": "cleveland",
+     "b": "pittsburgh",
+     "cost": 6
+    },
+    {
+     "a": "columbus",
+     "b": "pittsburgh",
+     "cost": 8
+    },
+    {
+     "a": "columbus",
+     "b": "ashburn",
+     "cost": 14
+    }
+   ]
+  },
+  "eucloud": {
+   "name": "EU Sovereign Cloud",
+   "blurb": "Original AI Grid map: 42 European hubs, dense short-haul mesh \u2014 cheap expansion, early contention.",
+   "devBaseline": false,
+   "areas": 6,
+   "cityCount": 42,
+   "edgeCount": 84,
+   "cities": [
+    {
+     "id": "dublin",
+     "area": 1,
+     "x": 60,
+     "y": 250
+    },
+    {
+     "id": "london",
+     "area": 1,
+     "x": 160,
+     "y": 300
+    },
+    {
+     "id": "manchester",
+     "area": 1,
+     "x": 150,
+     "y": 220
+    },
+    {
+     "id": "amsterdam",
+     "area": 1,
+     "x": 300,
+     "y": 240
+    },
+    {
+     "id": "rotterdam",
+     "area": 1,
+     "x": 280,
+     "y": 270
+    },
+    {
+     "id": "brussels",
+     "area": 1,
+     "x": 290,
+     "y": 310
+    },
+    {
+     "id": "luxembourg",
+     "area": 1,
+     "x": 330,
+     "y": 350
+    },
+    {
+     "id": "paris",
+     "area": 2,
+     "x": 240,
+     "y": 380
+    },
+    {
+     "id": "lyon",
+     "area": 2,
+     "x": 290,
+     "y": 470
+    },
+    {
+     "id": "marseille",
+     "area": 2,
+     "x": 310,
+     "y": 560
+    },
+    {
+     "id": "bordeaux",
+     "area": 2,
+     "x": 170,
+     "y": 490
+    },
+    {
+     "id": "madrid",
+     "area": 2,
+     "x": 120,
+     "y": 640
+    },
+    {
+     "id": "barcelona",
+     "area": 2,
+     "x": 230,
+     "y": 610
+    },
+    {
+     "id": "lisbon",
+     "area": 2,
+     "x": 20,
+     "y": 660
+    },
+    {
+     "id": "frankfurt",
+     "area": 3,
+     "x": 400,
+     "y": 340
+    },
+    {
+     "id": "munich",
+     "area": 3,
+     "x": 460,
+     "y": 430
+    },
+    {
+     "id": "berlin",
+     "area": 3,
+     "x": 520,
+     "y": 240
+    },
+    {
+     "id": "hamburg",
+     "area": 3,
+     "x": 440,
+     "y": 190
+    },
+    {
+     "id": "zurich",
+     "area": 3,
+     "x": 400,
+     "y": 440
+    },
+    {
+     "id": "geneva",
+     "area": 3,
+     "x": 340,
+     "y": 470
+    },
+    {
+     "id": "vienna",
+     "area": 3,
+     "x": 560,
+     "y": 420
+    },
+    {
+     "id": "stockholm",
+     "area": 4,
+     "x": 560,
+     "y": 90
+    },
+    {
+     "id": "oslo",
+     "area": 4,
+     "x": 460,
+     "y": 60
+    },
+    {
+     "id": "copenhagen",
+     "area": 4,
+     "x": 480,
+     "y": 150
+    },
+    {
+     "id": "helsinki",
+     "area": 4,
+     "x": 680,
+     "y": 60
+    },
+    {
+     "id": "gothenburg",
+     "area": 4,
+     "x": 440,
+     "y": 110
+    },
+    {
+     "id": "riga",
+     "area": 4,
+     "x": 680,
+     "y": 150
+    },
+    {
+     "id": "tallinn",
+     "area": 4,
+     "x": 700,
+     "y": 100
+    },
+    {
+     "id": "warsaw",
+     "area": 5,
+     "x": 640,
+     "y": 250
+    },
+    {
+     "id": "prague",
+     "area": 5,
+     "x": 540,
+     "y": 330
+    },
+    {
+     "id": "budapest",
+     "area": 5,
+     "x": 620,
+     "y": 420
+    },
+    {
+     "id": "krakow",
+     "area": 5,
+     "x": 660,
+     "y": 330
+    },
+    {
+     "id": "bratislava",
+     "area": 5,
+     "x": 600,
+     "y": 380
+    },
+    {
+     "id": "bucharest",
+     "area": 5,
+     "x": 760,
+     "y": 470
+    },
+    {
+     "id": "sofia",
+     "area": 5,
+     "x": 740,
+     "y": 540
+    },
+    {
+     "id": "milan",
+     "area": 6,
+     "x": 410,
+     "y": 520
+    },
+    {
+     "id": "rome",
+     "area": 6,
+     "x": 480,
+     "y": 620
+    },
+    {
+     "id": "naples",
+     "area": 6,
+     "x": 520,
+     "y": 670
+    },
+    {
+     "id": "athens",
+     "area": 6,
+     "x": 700,
+     "y": 700
+    },
+    {
+     "id": "zagreb",
+     "area": 6,
+     "x": 540,
+     "y": 500
+    },
+    {
+     "id": "belgrade",
+     "area": 6,
+     "x": 640,
+     "y": 520
+    },
+    {
+     "id": "istanbul",
+     "area": 6,
+     "x": 820,
+     "y": 600
+    }
+   ],
+   "edges": [
+    {
+     "a": "dublin",
+     "b": "london",
+     "cost": 12
+    },
+    {
+     "a": "dublin",
+     "b": "manchester",
+     "cost": 9
+    },
+    {
+     "a": "manchester",
+     "b": "london",
+     "cost": 6
+    },
+    {
+     "a": "london",
+     "b": "amsterdam",
+     "cost": 9
+    },
+    {
+     "a": "amsterdam",
+     "b": "rotterdam",
+     "cost": 2
+    },
+    {
+     "a": "rotterdam",
+     "b": "brussels",
+     "cost": 3
+    },
+    {
+     "a": "brussels",
+     "b": "amsterdam",
+     "cost": 5
+    },
+    {
+     "a": "brussels",
+     "b": "luxembourg",
+     "cost": 5
+    },
+    {
+     "a": "luxembourg",
+     "b": "rotterdam",
+     "cost": 7
+    },
+    {
+     "a": "london",
+     "b": "brussels",
+     "cost": 8
+    },
+    {
+     "a": "rotterdam",
+     "b": "london",
+     "cost": 7
+    },
+    {
+     "a": "paris",
+     "b": "lyon",
+     "cost": 8
+    },
+    {
+     "a": "lyon",
+     "b": "marseille",
+     "cost": 6
+    },
+    {
+     "a": "marseille",
+     "b": "barcelona",
+     "cost": 8
+    },
+    {
+     "a": "barcelona",
+     "b": "madrid",
+     "cost": 10
+    },
+    {
+     "a": "madrid",
+     "b": "lisbon",
+     "cost": 11
+    },
+    {
+     "a": "bordeaux",
+     "b": "madrid",
+     "cost": 9
+    },
+    {
+     "a": "paris",
+     "b": "bordeaux",
+     "cost": 8
+    },
+    {
+     "a": "bordeaux",
+     "b": "lyon",
+     "cost": 9
+    },
+    {
+     "a": "paris",
+     "b": "marseille",
+     "cost": 12
+    },
+    {
+     "a": "barcelona",
+     "b": "lyon",
+     "cost": 10
+    },
+    {
+     "a": "frankfurt",
+     "b": "hamburg",
+     "cost": 7
+    },
+    {
+     "a": "hamburg",
+     "b": "berlin",
+     "cost": 6
+    },
+    {
+     "a": "berlin",
+     "b": "frankfurt",
+     "cost": 9
+    },
+    {
+     "a": "frankfurt",
+     "b": "munich",
+     "cost": 7
+    },
+    {
+     "a": "munich",
+     "b": "vienna",
+     "cost": 8
+    },
+    {
+     "a": "munich",
+     "b": "zurich",
+     "cost": 6
+    },
+    {
+     "a": "zurich",
+     "b": "geneva",
+     "cost": 5
+    },
+    {
+     "a": "zurich",
+     "b": "frankfurt",
+     "cost": 6
+    },
+    {
+     "a": "munich",
+     "b": "berlin",
+     "cost": 9
+    },
+    {
+     "a": "vienna",
+     "b": "zurich",
+     "cost": 11
+    },
+    {
+     "a": "stockholm",
+     "b": "oslo",
+     "cost": 8
+    },
+    {
+     "a": "oslo",
+     "b": "gothenburg",
+     "cost": 6
+    },
+    {
+     "a": "gothenburg",
+     "b": "copenhagen",
+     "cost": 5
+    },
+    {
+     "a": "copenhagen",
+     "b": "stockholm",
+     "cost": 9
+    },
+    {
+     "a": "stockholm",
+     "b": "helsinki",
+     "cost": 8
+    },
+    {
+     "a": "helsinki",
+     "b": "tallinn",
+     "cost": 4
+    },
+    {
+     "a": "tallinn",
+     "b": "riga",
+     "cost": 5
+    },
+    {
+     "a": "riga",
+     "b": "helsinki",
+     "cost": 7
+    },
+    {
+     "a": "stockholm",
+     "b": "gothenburg",
+     "cost": 6
+    },
+    {
+     "a": "warsaw",
+     "b": "prague",
+     "cost": 9
+    },
+    {
+     "a": "prague",
+     "b": "bratislava",
+     "cost": 6
+    },
+    {
+     "a": "bratislava",
+     "b": "budapest",
+     "cost": 4
+    },
+    {
+     "a": "budapest",
+     "b": "krakow",
+     "cost": 7
+    },
+    {
+     "a": "krakow",
+     "b": "warsaw",
+     "cost": 5
+    },
+    {
+     "a": "budapest",
+     "b": "bucharest",
+     "cost": 10
+    },
+    {
+     "a": "bucharest",
+     "b": "sofia",
+     "cost": 6
+    },
+    {
+     "a": "warsaw",
+     "b": "budapest",
+     "cost": 9
+    },
+    {
+     "a": "prague",
+     "b": "krakow",
+     "cost": 8
+    },
+    {
+     "a": "milan",
+     "b": "rome",
+     "cost": 8
+    },
+    {
+     "a": "rome",
+     "b": "naples",
+     "cost": 5
+    },
+    {
+     "a": "milan",
+     "b": "zagreb",
+     "cost": 7
+    },
+    {
+     "a": "zagreb",
+     "b": "belgrade",
+     "cost": 7
+    },
+    {
+     "a": "naples",
+     "b": "athens",
+     "cost": 12
+    },
+    {
+     "a": "athens",
+     "b": "istanbul",
+     "cost": 9
+    },
+    {
+     "a": "belgrade",
+     "b": "istanbul",
+     "cost": 11
+    },
+    {
+     "a": "zagreb",
+     "b": "rome",
+     "cost": 9
+    },
+    {
+     "a": "belgrade",
+     "b": "athens",
+     "cost": 10
+    },
+    {
+     "a": "london",
+     "b": "paris",
+     "cost": 8
+    },
+    {
+     "a": "brussels",
+     "b": "paris",
+     "cost": 6
+    },
+    {
+     "a": "luxembourg",
+     "b": "paris",
+     "cost": 7
+    },
+    {
+     "a": "luxembourg",
+     "b": "frankfurt",
+     "cost": 5
+    },
+    {
+     "a": "amsterdam",
+     "b": "hamburg",
+     "cost": 8
+    },
+    {
+     "a": "amsterdam",
+     "b": "frankfurt",
+     "cost": 8
+    },
+    {
+     "a": "amsterdam",
+     "b": "copenhagen",
+     "cost": 13
+    },
+    {
+     "a": "lyon",
+     "b": "geneva",
+     "cost": 5
+    },
+    {
+     "a": "paris",
+     "b": "frankfurt",
+     "cost": 11
+    },
+    {
+     "a": "marseille",
+     "b": "milan",
+     "cost": 7
+    },
+    {
+     "a": "barcelona",
+     "b": "milan",
+     "cost": 13
+    },
+    {
+     "a": "hamburg",
+     "b": "copenhagen",
+     "cost": 6
+    },
+    {
+     "a": "berlin",
+     "b": "copenhagen",
+     "cost": 9
+    },
+    {
+     "a": "berlin",
+     "b": "warsaw",
+     "cost": 10
+    },
+    {
+     "a": "vienna",
+     "b": "bratislava",
+     "cost": 3
+    },
+    {
+     "a": "prague",
+     "b": "munich",
+     "cost": 8
+    },
+    {
+     "a": "vienna",
+     "b": "budapest",
+     "cost": 5
+    },
+    {
+     "a": "munich",
+     "b": "milan",
+     "cost": 8
+    },
+    {
+     "a": "vienna",
+     "b": "zagreb",
+     "cost": 7
+    },
+    {
+     "a": "geneva",
+     "b": "milan",
+     "cost": 6
+    },
+    {
+     "a": "riga",
+     "b": "warsaw",
+     "cost": 9
+    },
+    {
+     "a": "belgrade",
+     "b": "sofia",
+     "cost": 7
+    },
+    {
+     "a": "zagreb",
+     "b": "budapest",
+     "cost": 8
+    },
+    {
+     "a": "istanbul",
+     "b": "bucharest",
+     "cost": 10
+    },
+    {
+     "a": "london",
+     "b": "oslo",
+     "cost": 14
+    },
+    {
+     "a": "stockholm",
+     "b": "warsaw",
+     "cost": 10
+    }
+   ]
+  },
+  "apacgrid": {
+   "name": "APAC Grid",
+   "blurb": "Original AI Grid map: island clusters joined by submarine cables \u2014 cheap at home, dear to cross.",
+   "devBaseline": false,
+   "areas": 6,
+   "cityCount": 42,
+   "edgeCount": 73,
+   "cities": [
+    {
+     "id": "tokyo",
+     "area": 1,
+     "x": 870,
+     "y": 220
+    },
+    {
+     "id": "osaka",
+     "area": 1,
+     "x": 800,
+     "y": 250
+    },
+    {
+     "id": "nagoya",
+     "area": 1,
+     "x": 820,
+     "y": 230
+    },
+    {
+     "id": "fukuoka",
+     "area": 1,
+     "x": 730,
+     "y": 290
+    },
+    {
+     "id": "sapporo",
+     "area": 1,
+     "x": 880,
+     "y": 120
+    },
+    {
+     "id": "sendai",
+     "area": 1,
+     "x": 890,
+     "y": 180
+    },
+    {
+     "id": "hiroshima",
+     "area": 1,
+     "x": 760,
+     "y": 260
+    },
+    {
+     "id": "seoul",
+     "area": 2,
+     "x": 660,
+     "y": 240
+    },
+    {
+     "id": "incheon",
+     "area": 2,
+     "x": 620,
+     "y": 210
+    },
+    {
+     "id": "busan",
+     "area": 2,
+     "x": 700,
+     "y": 270
+    },
+    {
+     "id": "taipei",
+     "area": 2,
+     "x": 640,
+     "y": 380
+    },
+    {
+     "id": "kaohsiung",
+     "area": 2,
+     "x": 620,
+     "y": 430
+    },
+    {
+     "id": "hongkong",
+     "area": 2,
+     "x": 560,
+     "y": 400
+    },
+    {
+     "id": "macau",
+     "area": 2,
+     "x": 530,
+     "y": 430
+    },
+    {
+     "id": "singapore",
+     "area": 3,
+     "x": 450,
+     "y": 660
+    },
+    {
+     "id": "kualalumpur",
+     "area": 3,
+     "x": 420,
+     "y": 620
+    },
+    {
+     "id": "bangkok",
+     "area": 3,
+     "x": 390,
+     "y": 470
+    },
+    {
+     "id": "hanoi",
+     "area": 3,
+     "x": 460,
+     "y": 360
+    },
+    {
+     "id": "hochiminh",
+     "area": 3,
+     "x": 470,
+     "y": 540
+    },
+    {
+     "id": "phnompenh",
+     "area": 3,
+     "x": 430,
+     "y": 520
+    },
+    {
+     "id": "yangon",
+     "area": 3,
+     "x": 340,
+     "y": 420
+    },
+    {
+     "id": "jakarta",
+     "area": 4,
+     "x": 500,
+     "y": 750
+    },
+    {
+     "id": "surabaya",
+     "area": 4,
+     "x": 560,
+     "y": 760
+    },
+    {
+     "id": "batam",
+     "area": 4,
+     "x": 470,
+     "y": 690
+    },
+    {
+     "id": "manila",
+     "area": 4,
+     "x": 640,
+     "y": 520
+    },
+    {
+     "id": "cebu",
+     "area": 4,
+     "x": 670,
+     "y": 560
+    },
+    {
+     "id": "denpasar",
+     "area": 4,
+     "x": 590,
+     "y": 790
+    },
+    {
+     "id": "makassar",
+     "area": 4,
+     "x": 650,
+     "y": 750
+    },
+    {
+     "id": "sydney",
+     "area": 5,
+     "x": 820,
+     "y": 880
+    },
+    {
+     "id": "melbourne",
+     "area": 5,
+     "x": 760,
+     "y": 940
+    },
+    {
+     "id": "brisbane",
+     "area": 5,
+     "x": 840,
+     "y": 820
+    },
+    {
+     "id": "perth",
+     "area": 5,
+     "x": 560,
+     "y": 900
+    },
+    {
+     "id": "adelaide",
+     "area": 5,
+     "x": 690,
+     "y": 920
+    },
+    {
+     "id": "auckland",
+     "area": 5,
+     "x": 960,
+     "y": 900
+    },
+    {
+     "id": "wellington",
+     "area": 5,
+     "x": 940,
+     "y": 950
+    },
+    {
+     "id": "mumbai",
+     "area": 6,
+     "x": 80,
+     "y": 380
+    },
+    {
+     "id": "delhi",
+     "area": 6,
+     "x": 160,
+     "y": 280
+    },
+    {
+     "id": "bengaluru",
+     "area": 6,
+     "x": 160,
+     "y": 520
+    },
+    {
+     "id": "chennai",
+     "area": 6,
+     "x": 220,
+     "y": 510
+    },
+    {
+     "id": "hyderabad",
+     "area": 6,
+     "x": 180,
+     "y": 440
+    },
+    {
+     "id": "pune",
+     "area": 6,
+     "x": 110,
+     "y": 420
+    },
+    {
+     "id": "colombo",
+     "area": 6,
+     "x": 210,
+     "y": 610
+    }
+   ],
+   "edges": [
+    {
+     "a": "tokyo",
+     "b": "nagoya",
+     "cost": 4
+    },
+    {
+     "a": "nagoya",
+     "b": "osaka",
+     "cost": 3
+    },
+    {
+     "a": "osaka",
+     "b": "hiroshima",
+     "cost": 5
+    },
+    {
+     "a": "hiroshima",
+     "b": "fukuoka",
+     "cost": 5
+    },
+    {
+     "a": "tokyo",
+     "b": "sendai",
+     "cost": 4
+    },
+    {
+     "a": "sendai",
+     "b": "sapporo",
+     "cost": 6
+    },
+    {
+     "a": "tokyo",
+     "b": "osaka",
+     "cost": 6
+    },
+    {
+     "a": "fukuoka",
+     "b": "osaka",
+     "cost": 8
+    },
+    {
+     "a": "hiroshima",
+     "b": "nagoya",
+     "cost": 6
+    },
+    {
+     "a": "seoul",
+     "b": "incheon",
+     "cost": 2
+    },
+    {
+     "a": "seoul",
+     "b": "busan",
+     "cost": 6
+    },
+    {
+     "a": "incheon",
+     "b": "busan",
+     "cost": 7
+    },
+    {
+     "a": "hongkong",
+     "b": "macau",
+     "cost": 2
+    },
+    {
+     "a": "taipei",
+     "b": "kaohsiung",
+     "cost": 4
+    },
+    {
+     "a": "taipei",
+     "b": "hongkong",
+     "cost": 10
+    },
+    {
+     "a": "kaohsiung",
+     "b": "hongkong",
+     "cost": 9
+    },
+    {
+     "a": "macau",
+     "b": "kaohsiung",
+     "cost": 8
+    },
+    {
+     "a": "singapore",
+     "b": "kualalumpur",
+     "cost": 4
+    },
+    {
+     "a": "kualalumpur",
+     "b": "bangkok",
+     "cost": 8
+    },
+    {
+     "a": "bangkok",
+     "b": "yangon",
+     "cost": 7
+    },
+    {
+     "a": "bangkok",
+     "b": "phnompenh",
+     "cost": 6
+    },
+    {
+     "a": "phnompenh",
+     "b": "hochiminh",
+     "cost": 4
+    },
+    {
+     "a": "hochiminh",
+     "b": "hanoi",
+     "cost": 8
+    },
+    {
+     "a": "hanoi",
+     "b": "yangon",
+     "cost": 12
+    },
+    {
+     "a": "bangkok",
+     "b": "hochiminh",
+     "cost": 8
+    },
+    {
+     "a": "singapore",
+     "b": "bangkok",
+     "cost": 11
+    },
+    {
+     "a": "kualalumpur",
+     "b": "phnompenh",
+     "cost": 9
+    },
+    {
+     "a": "jakarta",
+     "b": "batam",
+     "cost": 5
+    },
+    {
+     "a": "jakarta",
+     "b": "surabaya",
+     "cost": 6
+    },
+    {
+     "a": "surabaya",
+     "b": "denpasar",
+     "cost": 4
+    },
+    {
+     "a": "jakarta",
+     "b": "makassar",
+     "cost": 9
+    },
+    {
+     "a": "manila",
+     "b": "cebu",
+     "cost": 5
+    },
+    {
+     "a": "surabaya",
+     "b": "makassar",
+     "cost": 7
+    },
+    {
+     "a": "denpasar",
+     "b": "makassar",
+     "cost": 6
+    },
+    {
+     "a": "jakarta",
+     "b": "denpasar",
+     "cost": 8
+    },
+    {
+     "a": "cebu",
+     "b": "makassar",
+     "cost": 9
+    },
+    {
+     "a": "sydney",
+     "b": "melbourne",
+     "cost": 6
+    },
+    {
+     "a": "melbourne",
+     "b": "adelaide",
+     "cost": 6
+    },
+    {
+     "a": "adelaide",
+     "b": "perth",
+     "cost": 15
+    },
+    {
+     "a": "sydney",
+     "b": "brisbane",
+     "cost": 5
+    },
+    {
+     "a": "auckland",
+     "b": "wellington",
+     "cost": 5
+    },
+    {
+     "a": "sydney",
+     "b": "auckland",
+     "cost": 14
+    },
+    {
+     "a": "adelaide",
+     "b": "sydney",
+     "cost": 8
+    },
+    {
+     "a": "perth",
+     "b": "melbourne",
+     "cost": 16
+    },
+    {
+     "a": "melbourne",
+     "b": "wellington",
+     "cost": 16
+    },
+    {
+     "a": "brisbane",
+     "b": "auckland",
+     "cost": 15
+    },
+    {
+     "a": "mumbai",
+     "b": "pune",
+     "cost": 3
+    },
+    {
+     "a": "pune",
+     "b": "hyderabad",
+     "cost": 6
+    },
+    {
+     "a": "hyderabad",
+     "b": "bengaluru",
+     "cost": 5
+    },
+    {
+     "a": "bengaluru",
+     "b": "chennai",
+     "cost": 4
+    },
+    {
+     "a": "chennai",
+     "b": "colombo",
+     "cost": 7
+    },
+    {
+     "a": "mumbai",
+     "b": "delhi",
+     "cost": 9
+    },
+    {
+     "a": "hyderabad",
+     "b": "chennai",
+     "cost": 6
+    },
+    {
+     "a": "mumbai",
+     "b": "hyderabad",
+     "cost": 7
+    },
+    {
+     "a": "pune",
+     "b": "bengaluru",
+     "cost": 8
+    },
+    {
+     "a": "mumbai",
+     "b": "bengaluru",
+     "cost": 9
+    },
+    {
+     "a": "chennai",
+     "b": "yangon",
+     "cost": 14
+    },
+    {
+     "a": "colombo",
+     "b": "singapore",
+     "cost": 18
+    },
+    {
+     "a": "mumbai",
+     "b": "singapore",
+     "cost": 21
+    },
+    {
+     "a": "hanoi",
+     "b": "hongkong",
+     "cost": 9
+    },
+    {
+     "a": "singapore",
+     "b": "hongkong",
+     "cost": 20
+    },
+    {
+     "a": "busan",
+     "b": "fukuoka",
+     "cost": 8
+    },
+    {
+     "a": "taipei",
+     "b": "fukuoka",
+     "cost": 14
+    },
+    {
+     "a": "singapore",
+     "b": "batam",
+     "cost": 3
+    },
+    {
+     "a": "singapore",
+     "b": "jakarta",
+     "cost": 12
+    },
+    {
+     "a": "hochiminh",
+     "b": "manila",
+     "cost": 15
+    },
+    {
+     "a": "hochiminh",
+     "b": "cebu",
+     "cost": 14
+    },
+    {
+     "a": "hongkong",
+     "b": "manila",
+     "cost": 13
+    },
+    {
+     "a": "taipei",
+     "b": "manila",
+     "cost": 12
+    },
+    {
+     "a": "denpasar",
+     "b": "perth",
+     "cost": 18
+    },
+    {
+     "a": "jakarta",
+     "b": "perth",
+     "cost": 19
+    },
+    {
+     "a": "tokyo",
+     "b": "manila",
+     "cost": 19
+    },
+    {
+     "a": "osaka",
+     "b": "manila",
+     "cost": 18
+    }
+   ]
+  },
+  "backbone": {
+   "name": "Global Backbone",
+   "blurb": "Original AI Grid map: the world as hubs and spokes \u2014 regional webs strung on transoceanic cables.",
+   "devBaseline": false,
+   "areas": 6,
+   "cityCount": 42,
+   "edgeCount": 76,
+   "cities": [
+    {
+     "id": "virginia",
+     "area": 1,
+     "x": 260,
+     "y": 330
+    },
+    {
+     "id": "newyork",
+     "area": 1,
+     "x": 290,
+     "y": 290
+    },
+    {
+     "id": "toronto",
+     "area": 1,
+     "x": 250,
+     "y": 260
+    },
+    {
+     "id": "montreal",
+     "area": 1,
+     "x": 290,
+     "y": 240
+    },
+    {
+     "id": "atlanta",
+     "area": 1,
+     "x": 230,
+     "y": 400
+    },
+    {
+     "id": "miami",
+     "area": 1,
+     "x": 270,
+     "y": 470
+    },
+    {
+     "id": "chicago",
+     "area": 1,
+     "x": 190,
+     "y": 290
+    },
+    {
+     "id": "california",
+     "area": 2,
+     "x": 60,
+     "y": 340
+    },
+    {
+     "id": "seattle",
+     "area": 2,
+     "x": 70,
+     "y": 240
+    },
+    {
+     "id": "dallas",
+     "area": 2,
+     "x": 160,
+     "y": 410
+    },
+    {
+     "id": "mexicocity",
+     "area": 2,
+     "x": 150,
+     "y": 500
+    },
+    {
+     "id": "saopaulo",
+     "area": 2,
+     "x": 330,
+     "y": 700
+    },
+    {
+     "id": "santiago",
+     "area": 2,
+     "x": 260,
+     "y": 760
+    },
+    {
+     "id": "bogota",
+     "area": 2,
+     "x": 250,
+     "y": 580
+    },
+    {
+     "id": "london",
+     "area": 3,
+     "x": 450,
+     "y": 220
+    },
+    {
+     "id": "frankfurt",
+     "area": 3,
+     "x": 500,
+     "y": 250
+    },
+    {
+     "id": "paris",
+     "area": 3,
+     "x": 465,
+     "y": 260
+    },
+    {
+     "id": "amsterdam",
+     "area": 3,
+     "x": 485,
+     "y": 225
+    },
+    {
+     "id": "madrid",
+     "area": 3,
+     "x": 430,
+     "y": 330
+    },
+    {
+     "id": "dublin",
+     "area": 3,
+     "x": 420,
+     "y": 200,
+     "code": "dub"
+    },
+    {
+     "id": "milan",
+     "area": 3,
+     "x": 505,
+     "y": 300
+    },
+    {
+     "id": "stockholm",
+     "area": 4,
+     "x": 530,
+     "y": 150
+    },
+    {
+     "id": "warsaw",
+     "area": 4,
+     "x": 560,
+     "y": 230
+    },
+    {
+     "id": "istanbul",
+     "area": 4,
+     "x": 590,
+     "y": 330
+    },
+    {
+     "id": "dubai",
+     "area": 4,
+     "x": 660,
+     "y": 430,
+     "code": "dxb"
+    },
+    {
+     "id": "telaviv",
+     "area": 4,
+     "x": 600,
+     "y": 390
+    },
+    {
+     "id": "johannesburg",
+     "area": 4,
+     "x": 560,
+     "y": 750
+    },
+    {
+     "id": "nairobi",
+     "area": 4,
+     "x": 600,
+     "y": 620
+    },
+    {
+     "id": "tokyo",
+     "area": 5,
+     "x": 900,
+     "y": 300
+    },
+    {
+     "id": "osaka",
+     "area": 5,
+     "x": 880,
+     "y": 320
+    },
+    {
+     "id": "seoul",
+     "area": 5,
+     "x": 850,
+     "y": 280
+    },
+    {
+     "id": "beijing",
+     "area": 5,
+     "x": 790,
+     "y": 270
+    },
+    {
+     "id": "shanghai",
+     "area": 5,
+     "x": 810,
+     "y": 330
+    },
+    {
+     "id": "hongkong",
+     "area": 5,
+     "x": 780,
+     "y": 410
+    },
+    {
+     "id": "taipei",
+     "area": 5,
+     "x": 820,
+     "y": 400
+    },
+    {
+     "id": "singapore",
+     "area": 6,
+     "x": 740,
+     "y": 560
+    },
+    {
+     "id": "mumbai",
+     "area": 6,
+     "x": 680,
+     "y": 470
+    },
+    {
+     "id": "chennai",
+     "area": 6,
+     "x": 700,
+     "y": 520
+    },
+    {
+     "id": "jakarta",
+     "area": 6,
+     "x": 760,
+     "y": 630
+    },
+    {
+     "id": "sydney",
+     "area": 6,
+     "x": 900,
+     "y": 780
+    },
+    {
+     "id": "melbourne",
+     "area": 6,
+     "x": 870,
+     "y": 830
+    },
+    {
+     "id": "auckland",
+     "area": 6,
+     "x": 970,
+     "y": 850
+    }
+   ],
+   "edges": [
+    {
+     "a": "virginia",
+     "b": "newyork",
+     "cost": 4
+    },
+    {
+     "a": "virginia",
+     "b": "toronto",
+     "cost": 6
+    },
+    {
+     "a": "virginia",
+     "b": "montreal",
+     "cost": 7
+    },
+    {
+     "a": "virginia",
+     "b": "atlanta",
+     "cost": 5
+    },
+    {
+     "a": "virginia",
+     "b": "miami",
+     "cost": 8
+    },
+    {
+     "a": "virginia",
+     "b": "chicago",
+     "cost": 6
+    },
+    {
+     "a": "newyork",
+     "b": "toronto",
+     "cost": 5
+    },
+    {
+     "a": "newyork",
+     "b": "montreal",
+     "cost": 6
+    },
+    {
+     "a": "atlanta",
+     "b": "miami",
+     "cost": 6
+    },
+    {
+     "a": "chicago",
+     "b": "toronto",
+     "cost": 5
+    },
+    {
+     "a": "california",
+     "b": "seattle",
+     "cost": 5
+    },
+    {
+     "a": "california",
+     "b": "dallas",
+     "cost": 7
+    },
+    {
+     "a": "california",
+     "b": "mexicocity",
+     "cost": 8
+    },
+    {
+     "a": "dallas",
+     "b": "mexicocity",
+     "cost": 7
+    },
+    {
+     "a": "mexicocity",
+     "b": "bogota",
+     "cost": 9
+    },
+    {
+     "a": "bogota",
+     "b": "saopaulo",
+     "cost": 11
+    },
+    {
+     "a": "saopaulo",
+     "b": "santiago",
+     "cost": 8
+    },
+    {
+     "a": "miami",
+     "b": "bogota",
+     "cost": 10
+    },
+    {
+     "a": "dallas",
+     "b": "atlanta",
+     "cost": 7
+    },
+    {
+     "a": "london",
+     "b": "paris",
+     "cost": 5
+    },
+    {
+     "a": "london",
+     "b": "amsterdam",
+     "cost": 4
+    },
+    {
+     "a": "london",
+     "b": "dublin",
+     "cost": 4
+    },
+    {
+     "a": "london",
+     "b": "frankfurt",
+     "cost": 6
+    },
+    {
+     "a": "london",
+     "b": "madrid",
+     "cost": 8
+    },
+    {
+     "a": "frankfurt",
+     "b": "paris",
+     "cost": 6
+    },
+    {
+     "a": "frankfurt",
+     "b": "amsterdam",
+     "cost": 4
+    },
+    {
+     "a": "frankfurt",
+     "b": "milan",
+     "cost": 6
+    },
+    {
+     "a": "paris",
+     "b": "madrid",
+     "cost": 8
+    },
+    {
+     "a": "milan",
+     "b": "madrid",
+     "cost": 10
+    },
+    {
+     "a": "frankfurt",
+     "b": "stockholm",
+     "cost": 8
+    },
+    {
+     "a": "frankfurt",
+     "b": "warsaw",
+     "cost": 7
+    },
+    {
+     "a": "warsaw",
+     "b": "stockholm",
+     "cost": 7
+    },
+    {
+     "a": "warsaw",
+     "b": "istanbul",
+     "cost": 9
+    },
+    {
+     "a": "istanbul",
+     "b": "telaviv",
+     "cost": 6
+    },
+    {
+     "a": "telaviv",
+     "b": "dubai",
+     "cost": 6
+    },
+    {
+     "a": "istanbul",
+     "b": "dubai",
+     "cost": 10
+    },
+    {
+     "a": "dubai",
+     "b": "nairobi",
+     "cost": 12
+    },
+    {
+     "a": "nairobi",
+     "b": "johannesburg",
+     "cost": 10
+    },
+    {
+     "a": "dubai",
+     "b": "johannesburg",
+     "cost": 15
+    },
+    {
+     "a": "tokyo",
+     "b": "osaka",
+     "cost": 3
+    },
+    {
+     "a": "tokyo",
+     "b": "seoul",
+     "cost": 7
+    },
+    {
+     "a": "seoul",
+     "b": "beijing",
+     "cost": 6
+    },
+    {
+     "a": "beijing",
+     "b": "shanghai",
+     "cost": 6
+    },
+    {
+     "a": "shanghai",
+     "b": "hongkong",
+     "cost": 6
+    },
+    {
+     "a": "hongkong",
+     "b": "taipei",
+     "cost": 5
+    },
+    {
+     "a": "shanghai",
+     "b": "taipei",
+     "cost": 7
+    },
+    {
+     "a": "tokyo",
+     "b": "shanghai",
+     "cost": 9
+    },
+    {
+     "a": "osaka",
+     "b": "seoul",
+     "cost": 7
+    },
+    {
+     "a": "singapore",
+     "b": "jakarta",
+     "cost": 5
+    },
+    {
+     "a": "singapore",
+     "b": "chennai",
+     "cost": 14
+    },
+    {
+     "a": "chennai",
+     "b": "mumbai",
+     "cost": 6
+    },
+    {
+     "a": "singapore",
+     "b": "hongkong",
+     "cost": 13
+    },
+    {
+     "a": "singapore",
+     "b": "sydney",
+     "cost": 17
+    },
+    {
+     "a": "sydney",
+     "b": "melbourne",
+     "cost": 5
+    },
+    {
+     "a": "sydney",
+     "b": "auckland",
+     "cost": 12
+    },
+    {
+     "a": "jakarta",
+     "b": "sydney",
+     "cost": 18
+    },
+    {
+     "a": "mumbai",
+     "b": "dubai",
+     "cost": 12
+    },
+    {
+     "a": "virginia",
+     "b": "london",
+     "cost": 16
+    },
+    {
+     "a": "california",
+     "b": "virginia",
+     "cost": 12
+    },
+    {
+     "a": "california",
+     "b": "tokyo",
+     "cost": 18
+    },
+    {
+     "a": "newyork",
+     "b": "london",
+     "cost": 15
+    },
+    {
+     "a": "singapore",
+     "b": "dubai",
+     "cost": 16
+    },
+    {
+     "a": "california",
+     "b": "sydney",
+     "cost": 21
+    },
+    {
+     "a": "saopaulo",
+     "b": "johannesburg",
+     "cost": 20
+    },
+    {
+     "a": "miami",
+     "b": "madrid",
+     "cost": 19
+    },
+    {
+     "a": "seattle",
+     "b": "tokyo",
+     "cost": 19
+    },
+    {
+     "a": "santiago",
+     "b": "auckland",
+     "cost": 21
+    },
+    {
+     "a": "newyork",
+     "b": "telaviv",
+     "cost": 20
+    },
+    {
+     "a": "atlanta",
+     "b": "johannesburg",
+     "cost": 21
+    },
+    {
+     "a": "saopaulo",
+     "b": "madrid",
+     "cost": 19
+    },
+    {
+     "a": "dubai",
+     "b": "hongkong",
+     "cost": 18
+    },
+    {
+     "a": "frankfurt",
+     "b": "beijing",
+     "cost": 20
+    },
+    {
+     "a": "london",
+     "b": "tokyo",
+     "cost": 21
+    },
+    {
+     "a": "milan",
+     "b": "mumbai",
+     "cost": 21
+    },
+    {
+     "a": "dubai",
+     "b": "shanghai",
+     "cost": 19
+    },
+    {
+     "a": "madrid",
+     "b": "chennai",
+     "cost": 21
+    }
+   ]
+  }
+ }
+}
